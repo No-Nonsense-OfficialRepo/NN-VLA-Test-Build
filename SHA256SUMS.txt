@@ -1,3 +1,3 @@
-de368153f90f047216beeb150f58275642be0410598f6ed19b82317db5d7a3a8  NN-VLA-v1.0.11-source.zip
-935129eb8882a3f4d7d3f76fdfc2cfdb52b84806b3658abd12b19adfea02b365  NNVLA-v1.0.11-Portable-Windows-x64.zip
-e9530f1cf0a003e2c1e12c0e745dd92ac966d96b6af0d5be7e23b4d6d11a237d  NN-VLA-Prepare-this-PC-Windows-x64.zip
+aba515e88339345f3d80fc777fee227e8f38d5c21b336b7f0394cda3c388cc49  NN-VLA-v1.0.12-source.zip
+10f6a83544004c1dda253428e4e1fbc184e1138448032ad9bd08788dfaac3ba1  NNVLA-v1.0.12-Portable-Windows-x64.zip
+f34b684f5c9e568f089860df255873c607ec280778edee9c76b48f4d37da61d6  NN-VLA-Prepare-this-PC-Windows-x64.zip
