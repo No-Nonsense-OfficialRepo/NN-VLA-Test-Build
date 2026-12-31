@@ -4,11 +4,11 @@ Portable Windows development test builds of No-Nonsense Virtual LAN Adapter.
 
 ## Download
 
-1. Download and extract the full Windows x64 ZIP to a writable folder. [Download NN VLA v1.0.16](https://github.com/No-Nonsense-OfficialRepo/NN-VLA-Test-Build/releases/download/v1.0.16/NNVLA-v1.0.16-Portable-Windows-x64.zip)
-2. Open `NN VLA V1.0.16.exe` and select **Settings → Force Setup** on a new PC or after moving the app. Approve the Windows administrator prompt and review the results.
-3. Choose **Host** or **Join**. Everyone in the room needs v1.0.16.
+1. Download and extract the full Windows x64 ZIP to your preferred folder, including Program Files. [Download NN VLA v1.0.17](https://github.com/No-Nonsense-OfficialRepo/NN-VLA-Test-Build/releases/download/v1.0.17/NNVLA-v1.0.17-Portable-Windows-x64.zip)
+2. Open `NN VLA V1.0.17.exe` and select **Settings → Force Setup** on a new PC or after moving the app. Approve the Windows administrator prompt and review the results.
+3. Choose **Host** or **Join**. Everyone in the room needs v1.0.17.
 
-Keep the app, `NN VLA Data` and `Prepare this PC` together. The bundled setup tool installs the service and signed driver offline and updates firewall rules for the current copy. [Release and standalone setup downloads](https://github.com/No-Nonsense-OfficialRepo/NN-VLA-Test-Build/releases/tag/v1.0.16)
+Keep `Prepare this PC` beside the app. In Program Files, NN VLA saves settings in `%LOCALAPPDATA%\NN VLA`. In writable folders, keep `NN VLA Data` beside the app when moving it. The bundled setup tool installs the service and signed driver offline and updates firewall rules for the current copy. [Release and standalone setup downloads](https://github.com/No-Nonsense-OfficialRepo/NN-VLA-Test-Build/releases/tag/v1.0.17)
 
 ## About this build
 
